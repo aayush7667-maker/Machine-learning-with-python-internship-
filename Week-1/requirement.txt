@@ -3,6 +3,4 @@ pandas>=2.2
 matplotlib>=3.8
 scikit-learn>=1.5
 jupyter>=1.0                                  
-
-
-s
+seaborn version= 0.13.2
